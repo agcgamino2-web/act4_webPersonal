@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Personal - AGC</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: lightBlue;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-image: url("https://static.vecteezy.com/system/resources/thumbnails/008/006/966/small_2x/the-moon-and-deep-space-photo.jpg");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    nav {
+      background-color: #023e8a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Estilo general de contenedores */
+    .contenedor {
+      background: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 10px ;
+      max-width: 1000px;
+    }
+
+    /* Estilo especial para galería */
+    .contenedor-galeria {
+      background: #e3f2fd;
+      border-left: 6px solid blue;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      margin: 10px;
+    }
+    .galeria {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    img {
+      max-width: 200px;
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* Contacto: layout izquierda-derecha */
+    .contacto-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .contacto-izq, .contacto-der {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+    .contacto-der img {
+      width: 30px;
+      height: 30px;
+    }
+
+    /* Texto con modificadores */
+    .texto-modificado { font-size: 18px; }
+    .negrita { font-weight: bold; }
+    .cursiva { font-style: italic; }
+    .subrayado { text-decoration: underline; }
+    .tachado { text-decoration: line-through; }
+    .color { color: darkred; }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado principal -->
+  <header>
+    <h1>Alejandro Gamiño Campos</h1>
+    <p>Página web personal</p>
+  </header>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <a href="#bio">Biografía</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#galeria">Galería</a>
+    <a href="#tabla">Tabla</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Biografía -->
+  <section id="bio" class="contenedor">
+    <h2>Sobre mí</h2>
+    <p>
+      Hola, soy Alejandro, tengo 20 años y actualmente soy estudiante de la Universidad Tecnológica de León (UTL).<br>
+      Me gusta la tecnología en especial la relacionada con los celulares, la música y trabajo de mesero en un local de hamburguesas.
+    </p>
+  </section>
+
+  <!-- Hobbies -->
+  <section id="hobbies" class="contenedor">
+    <h2>Mis gustos y hobbies</h2>
+    <p class="texto-modificado">
+      Tengo muchos gustos un tanto curiosos, hobbies que sigo actualmente y otros que por diferentes motivos termine dejando, me gusta mucho la música en especial el <span class="negrita">rock</span>, de la cual mi banda favorita es 
+      <span class="cursiva">Skillet</span>, alguno de mis hobbies son<span class="subrayado"> (el que tenía antes)</span>, es ser coleccionista, específicamente de <span class="tachado">HotWheels</span>, y el que tengo ahora <span class="color">coleccionar cubos de rubic</span>, pero además también disfruto de jugar juegos de consola o emularlos.
+    </p>
+    
+    <!-- Lista no ordenada -->
+    <h3>Cosas que me gustan hacer en mi tiempo libre</h3>
+    <ul>
+      <li>Dormir</li>
+      <li>Escuchar música</li>
+      <li>Jugar videojuegos</li>
+    </ul>
+    
+    <!-- Lista ordenada -->
+    <h3>Canciones favoritas</h3>
+    <ol>
+      <li>Shout your Freedom - Skilket</li>
+      <li>Safe and sound - Capital Cities</li>
+      <li>Feel invincible - Skillet</li>
+    </ol>
+    
+    <!-- Lista de definicion -->
+    <h3>Razones por las que deje de coleccionar HotWheels</h3>
+    <dl>
+      <dt>Escasez en tiendas</dt>
+      <dd>Es super difícil encontrarlos en tiendas por la demanda que tienen entre los coleccionistas y que los mismos distribuidores de mattel separen las piezas separadas para revenderlas.</dd>
+      <dt>Costos de reventa</dt>
+      <dd>Ya que no puedo conseguirlos normalmente en tiendas, me tocaba comprarlos en mercados o en tiendas independientes, pero en algunos modelos los costos se duplican, o hasta aumentan x5 su valor real, por ejemplo, los carritos Ferrari que en tiendas oficiales costarían 35 pesos, los revendedores los dan hasta en 250 pesos solamente por el tipo de carrito</dd>
+    </dl>
+  </section>
+
+  <!-- Imágenes aleatorias -->
+  <section id="galeria" class="contenedor contenedor-galeria">
+    <h2>Galería de imágenes aleatorias</h2>
+    <div class="galeria">
+      <img src="https://picsum.photos/200/200" alt="Imagen 1 libre">
+      <img src="https://picsum.photos/201/200" alt="Imagen 2 libre">
+      <img src="https://picsum.photos/202/200" alt="Imagen 3 libre">
+    </div>
+  </section>
+
+  <!-- Video favorito del YouTube -->
+  <section class="contenedor">
+    <h2>Mi Video favorito</h2>
+    <iframe width="560" height="315" 
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+      title="YouTube video player" 
+      frameborder="0" allowfullscreen>
+    </iframe>
+  </section>
+
+  <!-- Tabla -->
+  <section id="tabla" class="contenedor">
+    <h2>Mi ecosistema tecnológico</h2>
+    <table>
+      <tr>
+        <th>Dispositivo</th>
+        <th>Marca/Modelo</th>
+        <th>Uso principal</th>
+      </tr>
+      <tr>
+        <td>Teléfono principal</td>
+        <td>Samsung Galaxy A55</td>
+        <td>Lo uso como teléfono personal y para la parte académica</td>
+      </tr>
+      <tr>
+        <td>Teléfono secundario</td>
+        <td>Xiaomi Redmi 9</td>
+        <td>Lo tengo como teléfono para experimentar y para ver videos en redes sociales (cuando tengo ocupando el teléfono principal)</td>
+      </tr>
+      <tr>
+        <td>Smartwatch</td>
+        <td>Zeblaze GTS 3 pro</td>
+        <td>Lo uso para personal pero lo compre especialmente por la función de calculadora que me ayuda en el trabajo</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contenedor">
+    <h2>Contacto</h2>
+    <div class="contacto-flex">
+      <!-- Izquierda -->
+      <div class="contacto-izq">
+  <p>
+    Puedes conocer más de mis proyectos en mi 
+    <a href="https://github.com" target="_blank">GitHub</a> 
+    ó contactarme a través de mi correo electrónico 
+    <a href="agcgamino2@gmail.com">agcgamino2@gmail.com</a>.
+  </p>
+</div>
+      <!-- Derecha -->
+      <div class="contacto-der">
+        <a href="https://facebook.com" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook logo">
+        </a>
+        <a href="https://youtube.com" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube logo">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 AGC - LEVN402</p>
+  </footer>
+  
+</body>
+</html>
